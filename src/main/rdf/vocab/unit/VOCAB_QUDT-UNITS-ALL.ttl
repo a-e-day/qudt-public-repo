@@ -34211,6 +34211,7 @@ unit:LOG_S
   """@en ;
   rdfs:isDefinedBy <http://qudt.org/$$QUDT_VERSION$$/vocab/unit> ;
   rdfs:label "Logarithmic Molar Solubility"@en ;
+  rdfs:label "Logarithmic Molar Solubility" ;
   skos:altLabel "lg(mol/L)"@en .
 
 unit:LUX

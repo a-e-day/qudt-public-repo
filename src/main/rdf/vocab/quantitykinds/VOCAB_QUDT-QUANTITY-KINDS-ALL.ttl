@@ -10366,6 +10366,7 @@ quantitykind:LogarithmicMolarSolubility
   qudt:symbol "LogS" ;
   rdfs:isDefinedBy <http://qudt.org/$$QUDT_VERSION$$/vocab/quantitykind> ;
   rdfs:label "Logarithmic Molar Solubility"@en ;
+  rdfs:label "Logarithmic Molar Solubility" ;
   skos:broader quantitykind:Log10Ratio .
 
 quantitykind:LondonPenetrationDepth
