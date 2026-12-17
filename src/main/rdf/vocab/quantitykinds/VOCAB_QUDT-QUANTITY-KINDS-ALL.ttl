@@ -10358,7 +10358,6 @@ quantitykind:LogarithmicMolarSolubility
   dcterms:description """The base-10 logarithm of the molar solubility of a substance relative to a reference amount of 
     substance concentration of one mole per litre. Defined as LogS = log10(S / Sref), where Sref = 1 mol/L.
   """ ;
-  qudt:applicableUnit unit:LOG_S ;
   qudt:hasDimensionVector qkdv:A0E0L0I0M0H0T0D1 ;
   qudt:organizedUnder quantitykind:Log10Ratio ;
   qudt:plainTextDescription """The base-10 logarithm of the molar solubility of a substance relative to a reference amount 
